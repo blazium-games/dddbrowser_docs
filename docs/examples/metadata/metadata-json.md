@@ -27,7 +27,7 @@ This example shows how to provide scene metadata using a `<script>` tag with JSO
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/metadata-json.html
+https://blazium-games.github.io/DDDBrowserExamples/metadata-json.html
 ```
 
 ## Next Steps

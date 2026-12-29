@@ -20,7 +20,7 @@ This example shows how to use ImGui textboxes for quick information display.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/imgui-textbox-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/imgui-textbox-scene.html
 ```
 
 ## Next Steps

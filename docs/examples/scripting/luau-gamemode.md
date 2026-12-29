@@ -14,7 +14,7 @@ This example shows a gamemode script that manages scene-wide state and triggers 
 
 The script is available at:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/assets/gamemode_test.luau
+https://blazium-games.github.io/DDDBrowserExamples/assets/gamemode_test.luau
 ```
 
 ## Features
@@ -28,7 +28,7 @@ https://blazium-engine.github.io/DDDBrowserExamples/assets/gamemode_test.luau
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/luau-gamemode.html
+https://blazium-games.github.io/DDDBrowserExamples/luau-gamemode.html
 ```
 
 ## Next Steps

@@ -20,7 +20,7 @@ This example shows how to trigger manual saves using `Gamemode.saveGame()`.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_save_gamemode_manual.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_save_gamemode_manual.html
 ```
 
 ## Next Steps

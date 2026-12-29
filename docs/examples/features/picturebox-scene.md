@@ -20,7 +20,7 @@ This example shows how to create and use picturebox assets and instances.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/picturebox-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/picturebox-scene.html
 ```
 
 ## Next Steps

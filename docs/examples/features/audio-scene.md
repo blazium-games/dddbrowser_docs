@@ -21,7 +21,7 @@ This example shows how to use audio instances and script-controlled audio playba
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/audio-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/audio-scene.html
 ```
 
 ## Next Steps

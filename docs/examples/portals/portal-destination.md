@@ -19,7 +19,7 @@ This example is the target scene that portals can travel to.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/portal-destination.html
+https://blazium-games.github.io/DDDBrowserExamples/portal-destination.html
 ```
 
 ## Next Steps

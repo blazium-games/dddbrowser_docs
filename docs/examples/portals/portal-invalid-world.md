@@ -20,7 +20,7 @@ This example shows how DDDBrowser validates portal destinations and handles worl
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/portal-invalid-world.html
+https://blazium-games.github.io/DDDBrowserExamples/portal-invalid-world.html
 ```
 
 ## Next Steps

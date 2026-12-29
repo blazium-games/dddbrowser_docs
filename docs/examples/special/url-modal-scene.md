@@ -20,7 +20,7 @@ This example shows how scripts can trigger URL modals to open external websites.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/url-modal-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/url-modal-scene.html
 ```
 
 ## Next Steps

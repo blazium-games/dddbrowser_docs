@@ -50,7 +50,7 @@ To load a scene:
 
 1. **Enter a URL** in the URL input field at the top
    - The URL should point to an HTML page that contains scene metadata
-   - Example: `https://blazium-engine.github.io/DDDBrowserExamples/index.html`
+   - Example: `https://blazium-games.github.io/DDDBrowserExamples/index.html`
 
 2. **Click the Load button** or press Enter
 

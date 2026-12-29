@@ -21,7 +21,7 @@ This example shows how to configure a portal instance that allows travel to anot
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/portal-source.html
+https://blazium-games.github.io/DDDBrowserExamples/portal-source.html
 ```
 
 ## Next Steps

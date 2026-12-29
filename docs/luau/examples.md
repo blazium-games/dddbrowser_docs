@@ -261,7 +261,7 @@ function UrlModalTest:on_start()
     self.testUrls = {
         "https://www.example.com",
         "https://github.com",
-        "https://blazium-engine.github.io"
+        "https://blazium-games.github.io"
     }
     self.currentUrlIndex = 1
 end

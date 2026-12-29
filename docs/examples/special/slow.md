@@ -20,7 +20,7 @@ This example simulates slow asset downloads to demonstrate loading progress.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/slow.html
+https://blazium-games.github.io/DDDBrowserExamples/slow.html
 ```
 
 ## Next Steps

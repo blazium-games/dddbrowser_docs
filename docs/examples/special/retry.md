@@ -20,7 +20,7 @@ This example shows how DDDBrowser handles loading errors and provides retry opti
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/retry.html
+https://blazium-games.github.io/DDDBrowserExamples/retry.html
 ```
 
 ## Next Steps

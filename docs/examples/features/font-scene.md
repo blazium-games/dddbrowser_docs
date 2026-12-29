@@ -20,7 +20,7 @@ This example shows how to use custom TrueType fonts for text rendering.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/font-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/font-scene.html
 ```
 
 ## Next Steps

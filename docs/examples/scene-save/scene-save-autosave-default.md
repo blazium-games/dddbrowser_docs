@@ -20,7 +20,7 @@ This example shows how autosave volumes automatically save game state when the p
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_save_autosave_default.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_save_autosave_default.html
 ```
 
 ## Next Steps

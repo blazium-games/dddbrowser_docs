@@ -21,7 +21,7 @@ This example shows how to configure shadows for realistic lighting.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/lights-shadows.html
+https://blazium-games.github.io/DDDBrowserExamples/lights-shadows.html
 ```
 
 ## Next Steps

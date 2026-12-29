@@ -23,13 +23,13 @@ This example shows the simplest possible scene that will load successfully in DD
     {
       "id": "model1",
       "type": "model",
-      "uri": "https://blazium-engine.github.io/DDDBrowserExamples/assets/capsule.obj",
+      "uri": "https://blazium-games.github.io/DDDBrowserExamples/assets/capsule.obj",
       "mediaType": "model/obj"
     },
     {
       "id": "pingpong-script",
       "type": "script",
-      "uri": "https://blazium-engine.github.io/DDDBrowserExamples/assets/pingpong.luau",
+      "uri": "https://blazium-games.github.io/DDDBrowserExamples/assets/pingpong.luau",
       "mediaType": "application/x-luau"
     }
   ],
@@ -69,7 +69,7 @@ This example shows the simplest possible scene that will load successfully in DD
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_valid.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_valid.html
 ```
 
 ## Next Steps

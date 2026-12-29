@@ -24,7 +24,7 @@ This example shows how to provide scene metadata using HTML `<meta>` tags.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/metadata-html.html
+https://blazium-games.github.io/DDDBrowserExamples/metadata-html.html
 ```
 
 ## Next Steps

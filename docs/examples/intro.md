@@ -31,7 +31,7 @@ Examples are self-contained and can be loaded directly from their URLs.
 
 1. **Get the example URL**: Examples are hosted at:
    ```
-   https://blazium-engine.github.io/DDDBrowserExamples/
+   https://blazium-games.github.io/DDDBrowserExamples/
    ```
 
 2. **Load in DDDBrowser**:
@@ -76,7 +76,7 @@ Examples are organized by category:
 ## Example Index
 
 The main example hub is available at:
-- **URL**: `https://blazium-engine.github.io/DDDBrowserExamples/index.html`
+- **URL**: `https://blazium-games.github.io/DDDBrowserExamples/index.html`
 - **Features**: Portal hub connecting to all examples
 
 ## Next Steps

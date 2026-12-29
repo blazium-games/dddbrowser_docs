@@ -31,7 +31,7 @@ The example includes:
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_with_metadata.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_with_metadata.html
 ```
 
 ## Next Steps
