@@ -20,7 +20,7 @@ This example shows how to configure custom autosave notifications with custom te
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_save_autosave_custom_notification.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_save_autosave_custom_notification.html
 ```
 
 ## Next Steps

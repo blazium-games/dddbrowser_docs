@@ -20,7 +20,7 @@ This example shows all possible metadata fields including world information.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/metadata-full.html
+https://blazium-games.github.io/DDDBrowserExamples/metadata-full.html
 ```
 
 ## Next Steps

@@ -21,7 +21,7 @@ This example shows how to create and use textbox assets and instances, and how t
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/textbox-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/textbox-scene.html
 ```
 
 ## Next Steps

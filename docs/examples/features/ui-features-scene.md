@@ -20,7 +20,7 @@ This example focuses on user interface elements that can be displayed in scenes.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/ui-features-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/ui-features-scene.html
 ```
 
 ## Next Steps

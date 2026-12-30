@@ -20,7 +20,7 @@ This example shows how DDDBrowser handles portals with invalid or unreachable de
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/portal-invalid-url.html
+https://blazium-games.github.io/DDDBrowserExamples/portal-invalid-url.html
 ```
 
 ## Next Steps

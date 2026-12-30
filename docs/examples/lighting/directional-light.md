@@ -21,7 +21,7 @@ This example shows how to configure a directional light (like sunlight) with opt
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/directional-light.html
+https://blazium-games.github.io/DDDBrowserExamples/directional-light.html
 ```
 
 ## Next Steps

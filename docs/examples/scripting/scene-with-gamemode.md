@@ -20,7 +20,7 @@ This example shows how to define a gamemode script at the scene level.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_with_gamemode.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_with_gamemode.html
 ```
 
 ## Next Steps

@@ -21,7 +21,7 @@ This example shows how multiple lights interact and affect the scene.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_multiple_lights.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_multiple_lights.html
 ```
 
 ## Next Steps

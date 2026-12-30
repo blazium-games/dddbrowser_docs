@@ -21,7 +21,7 @@ This example shows how to configure a point light that emits light in all direct
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/point-light.html
+https://blazium-games.github.io/DDDBrowserExamples/point-light.html
 ```
 
 ## Next Steps

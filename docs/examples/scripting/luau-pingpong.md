@@ -14,7 +14,7 @@ This example shows the ping-pong script that animates an entity using sine wave 
 
 The script is available at:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/assets/pingpong.luau
+https://blazium-games.github.io/DDDBrowserExamples/assets/pingpong.luau
 ```
 
 ## Features
@@ -28,7 +28,7 @@ https://blazium-engine.github.io/DDDBrowserExamples/assets/pingpong.luau
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/luau-pingpong.html
+https://blazium-games.github.io/DDDBrowserExamples/luau-pingpong.html
 ```
 
 ## Next Steps

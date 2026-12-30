@@ -20,7 +20,7 @@ This example shows how to define script assets and attach them to instances.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_with_scripts.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_with_scripts.html
 ```
 
 ## Next Steps

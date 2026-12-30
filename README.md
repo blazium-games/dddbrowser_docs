@@ -62,7 +62,7 @@ This command generates static content into the `build` directory and can be serv
 
 The documentation is deployed to GitHub Pages at:
 ```
-https://blazium-engine.github.io/dddbrowser_docs/
+https://blazium-games.github.io/dddbrowser_docs/
 ```
 
 ### Deploying to GitHub Pages

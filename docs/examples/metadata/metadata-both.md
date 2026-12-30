@@ -20,7 +20,7 @@ This example shows how metadata can be provided in multiple formats, with priori
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/metadata-both.html
+https://blazium-games.github.io/DDDBrowserExamples/metadata-both.html
 ```
 
 ## Next Steps

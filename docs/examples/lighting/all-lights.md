@@ -21,7 +21,7 @@ This example shows point, directional, and spot lights together.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/all-lights.html
+https://blazium-games.github.io/DDDBrowserExamples/all-lights.html
 ```
 
 ## Next Steps

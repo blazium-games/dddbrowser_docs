@@ -20,7 +20,7 @@ This example shows how to define assets and place a single instance in the scene
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_single_entity.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_single_entity.html
 ```
 
 ## Next Steps

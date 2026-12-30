@@ -13,7 +13,7 @@ The URL input field is located in the top bar of DDDBrowser. To load a scene:
 1. **Enter a URL** in the input field
    - Prefer a valid **HTTPS** URL (HTTP requires an **Allow HTTP** confirmation)
    - Should point to an HTML page that embeds or references the scene definition
-   - Example: `https://blazium-engine.github.io/DDDBrowserExamples/index.html`
+   - Example: `https://blazium-games.github.io/DDDBrowserExamples/index.html`
 
 2. **Click Load** or press Enter
 

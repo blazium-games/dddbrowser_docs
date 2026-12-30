@@ -21,7 +21,7 @@ This example shows how to configure a spot light with inner and outer cone angle
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/spot-light.html
+https://blazium-games.github.io/DDDBrowserExamples/spot-light.html
 ```
 
 ## Next Steps

@@ -24,7 +24,7 @@ This example showcases all major features in a single scene, providing a complet
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/all-features-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/all-features-scene.html
 ```
 
 ## Next Steps

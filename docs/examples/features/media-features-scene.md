@@ -20,7 +20,7 @@ This example showcases audio playback and font rendering capabilities.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/media-features-scene.html
+https://blazium-games.github.io/DDDBrowserExamples/media-features-scene.html
 ```
 
 ## Next Steps

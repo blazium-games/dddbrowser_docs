@@ -20,7 +20,7 @@ This example shows the simplest metadata configuration using HTML meta tags.
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/scene_metadata_minimal.html
+https://blazium-games.github.io/DDDBrowserExamples/scene_metadata_minimal.html
 ```
 
 ## Next Steps

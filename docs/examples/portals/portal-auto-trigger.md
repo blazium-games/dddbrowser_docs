@@ -20,7 +20,7 @@ This example shows a portal configured with `autoTrigger: true` that travels imm
 
 Load this example:
 ```
-https://blazium-engine.github.io/DDDBrowserExamples/portal-auto-trigger.html
+https://blazium-games.github.io/DDDBrowserExamples/portal-auto-trigger.html
 ```
 
 ## Next Steps
